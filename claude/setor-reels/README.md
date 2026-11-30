@@ -4,7 +4,7 @@
 
 Claude finds the reels that did 2x or more of their creator's normal views in your niche, from accounts your size. It
 writes your version with a hook built to stop the scroll, plus two hook versions to test. It gives you the shot list and
-edit notes, builds the comment keyword to DM flow that hands every lead to your AI setter, schedules both versions as
+edit notes (or, in Claude Code, makes the edit itself with HyperFrames: cut pauses, camera moves, captions, the hook, cards, music, versions A and B), builds the comment keyword to DM flow that hands every lead to your AI setter, schedules both versions as
 trial reels at your best hours, and reads the numbers to pick the next reel.
 
 It is the same system one business account used to go from a median of about 150 views a reel to top reels of 21,000 to
@@ -53,17 +53,19 @@ post. It shows you exactly what will happen first. It never edits flows you buil
 | [`hooks.md`](hooks.md) | The first 3 seconds: stakes, the visual hook, scoring variants |
 | [`script.md`](script.md) | The body, the CTA, captions, the facts sheet |
 | [`filming.md`](filming.md) | Shot list, framing, Instagram safe zones, the edit, sound |
+| [`edit.md`](edit.md) | Making the edit with HyperFrames in Claude Code, A and B |
 | [`flows.md`](flows.md) | The comment keyword to DM flow |
 | [`publish.md`](publish.md) | Trial reels, A and B, the publish checklist |
 | [`measure.md`](measure.md) | What to read, what a weak number means, the scoreboard |
 | [`check_script.py`](check_script.py) | Scores a script and prints the caption lines |
 | [`make_flow.py`](make_flow.py) | Builds the flow for Setor |
+| [`reel_edit.py`](reel_edit.py) | The editor: phone take to finished reel (Node.js, ffmpeg, Python) |
 
 ## Po polsku
 
 Claude robi z tobą rolki od researchu do wyników: znajduje w twojej niszy rolki, które zrobiły 2x i więcej niż zwykle
 u ich twórcy (u kont twojej wielkości), pisze twoją wersję z hookiem, który zatrzymuje scroll, i z dwiema wersjami hooka
-do testu, daje listę ujęć i notatki do montażu, buduje flow "skomentuj słowo i dostań DM", planuje obie wersje jako
+do testu, daje listę ujęć i notatki do montażu (a w Claude Code sam robi montaż w HyperFrames, wersje A i B), buduje flow "skomentuj słowo i dostań DM", planuje obie wersje jako
 trial reels w twoich najlepszych godzinach i czyta wyniki, żeby wybrać następną rolkę. Potrzebujesz konta w Setorze z
 podłączonym Instagramem i Claude z podłączonym Setorem (connector `https://mcp.setor.ai/mcp`). Pisz do niego po polsku,
 a rolki napisze w języku twojej persony w Setorze. Niczego nie publikuje i niczego nie zmienia w Setorze bez twojego "tak".

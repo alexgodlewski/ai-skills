@@ -56,7 +56,7 @@ Run it for one reel or a batch of 3 to 5. Say in one line which step you are on.
 | 3. Find outliers | reels that did 2x or more of their creator's normal views, in the owner's lane; analyse the best 5 to 10 | `research.md` |
 | 4. Pick the idea | score each idea; copy a proven shape close and change one thing | `research.md` |
 | 5. Write | Setor's own version ("Nagraj to") as the first draft, then 3+ hooks, scored; the best 2 become version A and B; full script, captions, shot list, caption text, one keyword, the free thing they get | `hooks.md`, `script.md` |
-| 6. Film and edit | shot list, framing, safe zones, cuts, captions, sound; check what they send back | `filming.md` |
+| 6. Film and edit | shot list, framing, safe zones, cuts, captions, sound; check what they send back. In Claude Code you can make the whole edit yourself (A and B) from their phone take | `filming.md`, `edit.md` |
 | 7. Comment flow | one reel, one keyword, one flow; built with `make_flow.py`, created as a draft, published after the owner's yes | `flows.md` |
 | 8. Publish | A and B as trial reels 45 min apart in the account's best hours, after the owner's yes | `publish.md` |
 | 9. Measure | at 24 h and 72 h: views, watch time, skip rate, shares, saves, comments, leads; update the scoreboard; pick the next reel | `measure.md` |
@@ -118,8 +118,10 @@ There are three kinds of Setor tools:
 - `hooks.md`: what the first 3 seconds need, hook formulas that worked and flopped, scoring hook variants.
 - `script.md`: how to write the body, the CTA and the captions; the script format; the facts sheet.
 - `filming.md`: shot list, framing, Instagram safe zones, cuts and zooms, captions, sound, final checks.
+- `edit.md`: making the edit yourself with HyperFrames in Claude Code: prep, plan, build, render, the A/B check.
 - `flows.md`: the comment keyword to DM flow, the keyword check, binding the flow to the reel.
 - `publish.md`: trial reels, A and B, times, duplicates, the publish checklist.
 - `measure.md`: what to read when, what each bad number means, the scoreboard, what to make next.
 - `check_script.py`: scores a script and prints the caption lines. `python3 check_script.py script.txt --captions`
 - `make_flow.py`: builds the flow graph for `flow_create`. `python3 make_flow.py --help`
+- `reel_edit.py`: the editor (prep, build, render, compare). `python3 reel_edit.py --help`
