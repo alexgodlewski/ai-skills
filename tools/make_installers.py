@@ -100,6 +100,11 @@ SKILLS = {
         pitch="Claude can listen to any episode and learn from it. Give it a YouTube link, an Apple Podcasts or Spotify episode, a podcast feed or an audio file link, or a whole list. It gets the words (captions when there are any, otherwise it turns the audio into text on your computer or with your own API key), learns the method the episode teaches, and saves it as a skill you keep.",
         use="> Listen to this: [LINK]. Learn what it teaches and turn it into a skill I can use forever.\n\nThen use it: *Check my sales call against what this episode teaches.* Or: *Rewrite my offer the way this episode teaches.*",
     ),
+    "setor-reels": dict(
+        title="Setor Reels Skill",
+        pitch="Turn Claude into your reel team, built on Setor. It finds the reels that did 2x or more of their creator's normal views in your niche, from accounts your size, writes your version with a hook built to stop the scroll and two hook versions to test, gives you the shot list and edit notes, builds the comment keyword to DM flow that hands every lead to your AI setter, schedules both versions as trial reels at your best hours, and reads the numbers to pick the next reel. Needs a Setor account with Setor connected to Claude (custom connector https://mcp.setor.ai/mcp).",
+        use="> /setor-reels find me 3 reel ideas for this week\n\nOr: *Write me a reel from the best outlier in my niche, with two hooks.* Claude never publishes, creates a flow or changes anything in Setor without your yes.",
+    ),
 }
 
 TEMPLATE = """---
@@ -164,12 +169,15 @@ USE_SHORT = {
     "lookalike": "type `/lookalike` and give their customer list",
     "podcast-skill": "paste a podcast or video link and say: listen to this, learn what it teaches, and turn it into a skill",
     "show-up": "type `/show-up` and their offer, how far ahead calls are booked, and their channels",
+    "setor-reels": "connect Setor first if it is not connected (custom connector https://mcp.setor.ai/mcp), then type `/setor-reels` and what they want, for example find me 3 reel ideas for this week",
 }
 
 # helper files that go next to SKILL.md (same folder in the repo, same folder after install)
 EXTRA = {
     "paper": [("paper_ocr.swift", "swift"), ("paper_index.py", "python")],
     "podcast-skill": [("transcript.py", "python")],
+    "setor-reels": [(f, "markdown") for f in ("research.md", "hooks.md", "script.md", "filming.md", "flows.md", "publish.md", "measure.md")]
+                   + [("check_script.py", "python"), ("make_flow.py", "python")],
 }
 # installer file name, when it is not <name>-skill.md
 OUTNAME = {"skill-thief": "skill-thief.md", "podcast-skill": "podcast-skill.md"}
