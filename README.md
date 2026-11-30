@@ -72,6 +72,8 @@ Made by [Alex Godlewski](https://www.instagram.com/alexgodlewsky/). If one of th
 | [client-map](guides/client-map) | The map of AI agents that take a coach from a new reel to a booked call, step by step, with what you need for each |
 | [ad-hooks](guides/ad-hooks) | 5 hooks for Facebook ads, with an example for each and the Claude prompt that fills them in for your offer |
 | [50-ad-hooks](guides/50-ad-hooks) | 50 ad hooks for coaches in the five types that still work, plus the prompt that makes them fit your business |
+| [chatgpt-business-hub](guides/chatgpt-business-hub) | How to claim your business in ChatGPT Business Hub: where it is, the verification options (including the DNS line and the common mistake), the identity check, what to fill in, and where to read your numbers |
+| [claude-four-jobs](guides/claude-four-jobs) | Four Claude setups for the four jobs small businesses pay for every month: social media, SEO, copywriting and an assistant, with copy and paste prompts for each |
 
 ## How to install
 
