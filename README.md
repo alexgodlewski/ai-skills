@@ -75,6 +75,7 @@ Made by [Alex Godlewski](https://www.instagram.com/alexgodlewsky/). If one of th
 | [50-ad-hooks](guides/50-ad-hooks) | 50 ad hooks for coaches in the five types that still work, plus the prompt that makes them fit your business |
 | [chatgpt-business-hub](guides/chatgpt-business-hub) | How to claim your business in ChatGPT Business Hub: where it is, the verification options (including the DNS line and the common mistake), the identity check, what to fill in, and where to read your numbers |
 | [claude-four-jobs](guides/claude-four-jobs) | Four Claude setups for the four jobs small businesses pay for every month: social media, SEO, copywriting and an assistant, with copy and paste prompts for each |
+| [winning-ads-formula](guides/winning-ads-formula) | Find the ads that make your competitor money in the Meta Ad Library (the start date trick) and the Claude prompt that turns them into your own formula |
 
 ## How to install
 
