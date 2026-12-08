@@ -100,6 +100,11 @@ SKILLS = {
         pitch="Claude can listen to any episode and learn from it. Give it a YouTube link, an Apple Podcasts or Spotify episode, a podcast feed or an audio file link, or a whole list. It gets the words (captions when there are any, otherwise it turns the audio into text on your computer or with your own API key), learns the method the episode teaches, and saves it as a skill you keep.",
         use="> Listen to this: [LINK]. Learn what it teaches and turn it into a skill I can use forever.\n\nThen use it: *Check my sales call against what this episode teaches.* Or: *Rewrite my offer the way this episode teaches.*",
     ),
+    "study": dict(
+        title="Study Skill",
+        pitch="Study any creator like a pro, then post your version. Type `/study` and an Instagram @handle. Claude pulls their last 100 reels, finds the ones that did 3x or more their normal views (and the flops), downloads and transcribes the winners, breaks down the hook, the topic, the first 3 seconds and the beat order, finds the pattern across creators, then writes your version in your own words with three hooks and a shot list. Needs a free Apify or RapidAPI account for the reel data (the skill walks you through it).",
+        use="> /study @creator1 @creator2\n\nOr: *Find me 3 creators in my niche to study.* Claude asks for your real story and numbers before it writes anything, and never copies the creator's words.",
+    ),
     "setor-reels": dict(
         title="Setor Reels Skill",
         pitch="Turn Claude into your reel team, built on Setor. It finds the reels that did 2x or more of their creator's normal views in your niche, from accounts your size, writes your version with a hook built to stop the scroll and two hook versions to test, gives you the shot list and edit notes (or makes the edit itself with HyperFrames in Claude Code), builds the comment keyword to DM flow that hands every lead to your AI setter, schedules both versions as trial reels at your best hours, and reads the numbers to pick the next reel. Needs a Setor account with Setor connected to Claude (custom connector https://mcp.setor.ai/mcp).",
@@ -169,6 +174,7 @@ USE_SHORT = {
     "lookalike": "type `/lookalike` and give their customer list",
     "podcast-skill": "paste a podcast or video link and say: listen to this, learn what it teaches, and turn it into a skill",
     "show-up": "type `/show-up` and their offer, how far ahead calls are booked, and their channels",
+    "study": "type `/study` and one or more Instagram @handles (the first run sets up the free data key)",
     "setor-reels": "connect Setor first if it is not connected (custom connector https://mcp.setor.ai/mcp), then type `/setor-reels` and what they want, for example find me 3 reel ideas for this week",
 }
 
@@ -176,6 +182,7 @@ USE_SHORT = {
 EXTRA = {
     "paper": [("paper_ocr.swift", "swift"), ("paper_index.py", "python")],
     "podcast-skill": [("transcript.py", "python")],
+    "study": [("study.py", "python"), ("hooks.md", "markdown")],
     "setor-reels": [(f, "markdown") for f in ("research.md", "hooks.md", "script.md", "filming.md", "edit.md", "flows.md", "publish.md", "measure.md")]
                    + [("check_script.py", "python"), ("make_flow.py", "python"), ("reel_edit.py", "python")],
 }
