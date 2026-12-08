@@ -100,6 +100,11 @@ SKILLS = {
         pitch="Claude can listen to any episode and learn from it. Give it a YouTube link, an Apple Podcasts or Spotify episode, a podcast feed or an audio file link, or a whole list. It gets the words (captions when there are any, otherwise it turns the audio into text on your computer or with your own API key), learns the method the episode teaches, and saves it as a skill you keep.",
         use="> Listen to this: [LINK]. Learn what it teaches and turn it into a skill I can use forever.\n\nThen use it: *Check my sales call against what this episode teaches.* Or: *Rewrite my offer the way this episode teaches.*",
     ),
+    "find": dict(
+        title="Find Skill",
+        pitch="The one skill that gets you every other skill, safely. Type `/find` and the job you want done (run my Google ads, follow up with leads, answer my reviews). Claude searches the open library of Claude skills (skills.sh), keeps only skills with real installs whose security audits passed, reads each one before it touches your computer, shows you the top 3, installs the one you pick and tests it on your real task. Needs Node.js for npx.",
+        use="> /find follow up with leads who went quiet\n\nNothing is installed without your yes, and never a skill with a failed security audit.",
+    ),
     "study": dict(
         title="Study Skill",
         pitch="Study any creator like a pro, then post your version. Type `/study` and an Instagram @handle. Claude pulls their last 100 reels, finds the ones that did 3x or more their normal views (and the flops), downloads and transcribes the winners, breaks down the hook, the topic, the first 3 seconds and the beat order, finds the pattern across creators, then writes your version in your own words with three hooks and a shot list. Needs a free Apify or RapidAPI account for the reel data (the skill walks you through it).",
@@ -174,6 +179,7 @@ USE_SHORT = {
     "lookalike": "type `/lookalike` and give their customer list",
     "podcast-skill": "paste a podcast or video link and say: listen to this, learn what it teaches, and turn it into a skill",
     "show-up": "type `/show-up` and their offer, how far ahead calls are booked, and their channels",
+    "find": "type `/find` and the job they want done",
     "study": "type `/study` and one or more Instagram @handles (the first run sets up the free data key)",
     "setor-reels": "connect Setor first if it is not connected (custom connector https://mcp.setor.ai/mcp), then type `/setor-reels` and what they want, for example find me 3 reel ideas for this week",
 }
