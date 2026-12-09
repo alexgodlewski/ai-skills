@@ -115,6 +115,11 @@ SKILLS = {
         pitch="Turn Claude into your reel team, built on Setor. It finds the reels that did 2x or more of their creator's normal views in your niche, from accounts your size, writes your version with a hook built to stop the scroll and two hook versions to test, gives you the shot list and edit notes (or makes the edit itself with HyperFrames in Claude Code), builds the comment keyword to DM flow that hands every lead to your AI setter, schedules both versions as trial reels at your best hours, and reads the numbers to pick the next reel. Needs a Setor account with Setor connected to Claude (custom connector https://mcp.setor.ai/mcp).",
         use="> /setor-reels find me 3 reel ideas for this week\n\nOr: *Write me a reel from the best outlier in my niche, with two hooks.* Claude never publishes, creates a flow or changes anything in Setor without your yes.",
     ),
+    "hook": dict(
+        title="Hook Skill",
+        pitch="Turn Claude into a hook machine. Most videos lose most of their viewers in the first 3 seconds. Type `/hook` and your topic: Claude writes ten hooks that each do three jobs (say the topic in the first words, show the viewer their own life, flip what they expect), scores every one, cuts the weak ones and tells you which one to post first and which two to test.",
+        use="> /hook how I answer every Google review in 2 minutes a day\n\nOr paste your script and say: *write me hooks for this*. Claude never makes up a number: if a hook needs a fact you did not give, it leaves a blank for you.",
+    ),
 }
 
 TEMPLATE = """---
@@ -181,6 +186,7 @@ USE_SHORT = {
     "show-up": "type `/show-up` and their offer, how far ahead calls are booked, and their channels",
     "find": "type `/find` and the job they want done",
     "study": "type `/study` and one or more Instagram @handles (the first run sets up the free data key)",
+    "hook": "type `/hook` and their topic, or paste a script",
     "setor-reels": "connect Setor first if it is not connected (custom connector https://mcp.setor.ai/mcp), then type `/setor-reels` and what they want, for example find me 3 reel ideas for this week",
 }
 
